@@ -228,6 +228,7 @@ wrap-descriptions = 120
 pre-summary-newline = true
 close-quotes-on-newline = true
 in-place = true
+git commit -m "My custom changes"
 
 [tool.codespell]
 ignore-words-list = "grey,writeable,finalY,RepResNet,Idenfy,WIT,Smoot,EHR,ROUGE,ALS,iTerm,Carmel,FPR,Hach,Calle,ore,COO,MOT,crate,nd,ned,strack,dota,ane,segway,fo,gool,winn,commend,bloc,nam,afterall,skelton,goin,alls"
